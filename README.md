@@ -14,6 +14,7 @@ The app does not try to replace ChatGPT or become a full lesson platform. It hel
 - Copyable ChatGPT prompt
 - Open ChatGPT link
 - Local copy count, last copied topic, and last copied date
+- Responsive minimalist interface with neutral surfaces, subtle borders, and restrained accent color
 - Suggested public repo name: `stackcoach`
 - Suggested GitHub Pages shape: `https://YOUR_GITHUB_USERNAME.github.io/stackcoach/`
 
